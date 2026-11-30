@@ -1,0 +1,31 @@
+name: refresh-data
+on:
+  schedule:
+    - cron: "0 2 * * *"      # daily 02:00 UTC = 06:00 GST
+  workflow_dispatch:          # manual "Run workflow" button
+  push:
+    paths: ["pipeline/fetch_all.py", "config.py", ".github/workflows/refresh.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Fetch all series
+        run: python pipeline/fetch_all.py
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data logs
+          git commit -m "data: scheduled refresh $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing to commit"
+          git pull --rebase
+          git push
