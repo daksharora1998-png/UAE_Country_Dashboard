@@ -11,7 +11,7 @@
     },
     "brent": {
       "status": "ok",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M",
@@ -21,24 +21,24 @@
     "cpi": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-06-01",
       "rows": 150,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARE.CPI._T.IX.M (fallback) + saved FCSC observations",
       "note": "FCSC unavailable (HTTPError); IMF CPI dataset used; FCSC observations after Dec 2025 carried forward from the last FCSC fetch."
     },
     "rates": {
-      "status": "stale",
-      "message": "ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=120)",
-      "last_ok_utc": "2026-11-30T23:49:03Z",
-      "latest_obs": "2026-09-01",
-      "rows": 152,
-      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/06/INR.xml (ARE_EIBOR_ENDE_PA) + FRED IOER/IORB [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
+      "latest_obs": "2026-12-01",
+      "rows": 156,
+      "source_detail": "CBUAE EIBOR spreadsheets (fallback) + Federal Reserve Board DDP (PRATES: RESBME_N.D, RESBM_N.D)",
+      "note": "FCSC unavailable (HTTPError); EIBOR taken from CBUAE's own files."
     },
     "credit": {
       "status": "ok",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-08-01",
       "rows": 152,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
@@ -47,7 +47,7 @@
     },
     "eer": {
       "status": "ok",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "BIS SDMX API: WS_EER M.N.B.AE and M.R.B.AE",
@@ -56,7 +56,7 @@
     },
     "reserves": {
       "status": "ok",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-09-01",
       "rows": 153,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IL/+/ARE.TRGMV_REVS.USD.M (fallback)",
@@ -66,7 +66,7 @@
     "fx": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/ER/+/ARE.XDC_USD.EOP_RT.M (fallback)",
@@ -74,7 +74,7 @@
     },
     "crude": {
       "status": "ok",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2026-07-01",
       "rows": 151,
       "source_detail": "https://www.eia.gov/opendata/bulk/INTL.zip (INTL.57-1-ARE-TBPD.M; EIA last updated 2026-11-09)",
@@ -83,7 +83,7 @@
     },
     "weo": {
       "status": "ok",
-      "last_ok_utc": "2026-12-01T00:26:12Z",
+      "last_ok_utc": "2026-12-01T18:57:34Z",
       "latest_obs": "2025-07-01",
       "rows": 18,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/ARE.NGDP_RPCH.A (WEO vintage 2026; years >= 2026 are projections)",
@@ -91,7 +91,7 @@
       "note": ""
     }
   },
-  "last_run_utc": "2026-12-01T00:26:12Z",
-  "last_run_summary": "8/10 series updated",
-  "last_successful_refresh_utc": "2026-12-01T00:26:12Z"
+  "last_run_utc": "2026-12-01T18:57:34Z",
+  "last_run_summary": "9/10 series updated",
+  "last_successful_refresh_utc": "2026-12-01T18:57:34Z"
 }
