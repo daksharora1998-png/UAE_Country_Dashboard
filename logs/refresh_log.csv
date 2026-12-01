@@ -18,3 +18,13 @@ run_utc,series,status,rows,latest_obs,message
 2026-12-01T00:06:22Z,eer,ok,154,2026-10-01,
 2026-12-01T00:06:22Z,reserves,ok,153,2026-09-01,
 2026-12-01T00:06:22Z,fx,ok,154,2026-10-01,
+2026-12-01T00:26:12Z,gdp,stale,50,2026-04-01,HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml
+2026-12-01T00:26:12Z,crude,ok,151,2026-07-01,
+2026-12-01T00:26:12Z,brent,ok,154,2026-10-01,
+2026-12-01T00:26:12Z,weo,ok,18,2025-07-01,
+2026-12-01T00:26:12Z,cpi,ok,150,2026-06-01,
+2026-12-01T00:26:12Z,rates,stale,152,2026-09-01,"ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=120)"
+2026-12-01T00:26:12Z,credit,ok,152,2026-08-01,
+2026-12-01T00:26:12Z,eer,ok,154,2026-10-01,
+2026-12-01T00:26:12Z,reserves,ok,153,2026-09-01,
+2026-12-01T00:26:12Z,fx,ok,154,2026-10-01,
