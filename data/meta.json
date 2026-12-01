@@ -1,12 +1,13 @@
 {
   "series": {
     "gdp": {
-      "status": "error",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml"
-    },
-    "oil": {
-      "status": "error",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml"
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-04-01",
+      "rows": 50,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml (NGDP_PA_R_XDC, NGDPVA_R_ISIC4_B_XDC; quarterly, AED mn, 2010 prices) [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
     },
     "brent": {
       "status": "ok",
@@ -17,12 +18,22 @@
       "message": ""
     },
     "cpi": {
-      "status": "error",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/05/CPI_UAE.xml"
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-06-01",
+      "rows": 150,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/05/CPI_UAE.xml (PCPI_IX, base 2021) + https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARE.CPI._T.IX.M (pre-2021) [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
     },
     "rates": {
-      "status": "error",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/06/INR.xml"
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-09-01",
+      "rows": 152,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/06/INR.xml (ARE_EIBOR_ENDE_PA) + FRED IOER/IORB [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
     },
     "credit": {
       "status": "ok",
@@ -49,10 +60,16 @@
       "message": ""
     },
     "fx": {
-      "status": "error",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/06/EXR.xml"
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-09-01",
+      "rows": 153,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/06/EXR.xml (ENDE_XDC_USD_RATE) [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
     }
   },
-  "last_run_utc": "2026-11-30T23:37:17Z",
-  "last_run_summary": "4/9 series fetched successfully"
+  "last_run_utc": "2026-11-30T23:49:03Z",
+  "last_run_summary": "5/5 series updated",
+  "last_successful_refresh_utc": "2026-11-30T23:49:03Z"
 }
