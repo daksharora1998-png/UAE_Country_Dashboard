@@ -82,7 +82,7 @@ SERIES = {
         "section": "Prices and monetary policy",
         "units": "% per annum, end of month",
         "freq": "Monthly",
-        "source": "EIBOR: CBUAE via FCSC National Summary Data Page; IORB: Federal Reserve Board via FRED",
+        "source": "EIBOR: CBUAE via FCSC National Summary Data Page; IOER/IORB: Federal Reserve Board",
         "source_url": FCSC_NSDP,
         "transform": "3-month EIBOR, end of month. Fed rate is IOER until 28 Jul 2021 and IORB thereafter (the Fed "
                      "replaced IOER with IORB on 29 Jul 2021), daily data sampled at month end. The CBUAE Base Rate is "

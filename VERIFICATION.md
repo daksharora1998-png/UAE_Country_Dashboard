@@ -14,7 +14,7 @@ Each row compares the value stored in `data/<series>.csv` with the value in the 
 | Brent | Oct 2026 | 108.41 US$/bbl | 108.4127 | IMF PCPS API, series G001.POILBRE.USD.M | ✅ |
 | CPI inflation | Dec 2025 y/y (last month on the published 2021 base) | +2.04% (index 111.08) | +2.04% y/y, index 111.08 | FCSC NSDP `CPI_UAE.xml` (PCPI_IX, base 2021); FCSC Dec 2025 CPI release as reported by Trading Economics | ✅ |
 | 3-month EIBOR | Sep 2026, end of month | 4.318% | 4.31829 | FCSC NSDP `INR.xml` (ARE_EIBOR_ENDE_PA, CBUAE data) | ✅ |
-| Fed IORB | Latest (Nov 2026) | 3.90% | 3.90 (30 Nov 2026) | FRED series IORB (Federal Reserve Board). Consistent with CBUAE's 28 Oct 2026 statement holding the Base Rate at 3.9% after the Fed left IORB unchanged | ✅ |
+| Fed IORB | Sep 2026 change and latest | 3.65% → 3.90% from Sep 2026; 3.90% in Dec 2026 | IORB 3.65 on 16 Sep, 3.90 from 17 Sep 2026; 3.90 on 1 Dec 2026 | Federal Reserve Board Data Download Program, PRATES (RESBM_N.D). Consistent with CBUAE raising its Base Rate on 16 Sep 2026 and holding it at 3.9% on 28 Oct 2026 | ✅ |
 | Private credit | Aug 2026 stock | 1,666.12 AED bn (+12.4% y/y) | 1,666,116,901,023 AED | IMF MFS_DC API, ARE.DCORP_A_ACO_PS.XDC.M (CBUAE data) | ✅ |
 | NEER | Oct 2026 | 109.35 | 109.35 | BIS API, WS_EER M.N.B.AE | ✅ |
 | REER | Oct 2026 | 95.07 | 95.07 | BIS API, WS_EER M.R.B.AE | ✅ |
