@@ -1,0 +1,75 @@
+{
+  "series": {
+    "gdp": {
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-04-01",
+      "rows": 50,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml (NGDP_PA_R_XDC, NGDPVA_R_ISIC4_B_XDC; quarterly, AED mn, 2010 prices) [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
+    },
+    "brent": {
+      "status": "ok",
+      "last_ok_utc": "2026-11-30T23:37:17Z",
+      "latest_obs": "2026-10-01",
+      "rows": 154,
+      "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M",
+      "message": ""
+    },
+    "cpi": {
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-06-01",
+      "rows": 150,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/05/CPI_UAE.xml (PCPI_IX, base 2021) + https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARE.CPI._T.IX.M (pre-2021) [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
+    },
+    "rates": {
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-09-01",
+      "rows": 152,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/06/INR.xml (ARE_EIBOR_ENDE_PA) + FRED IOER/IORB [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
+    },
+    "credit": {
+      "status": "ok",
+      "last_ok_utc": "2026-11-30T23:37:17Z",
+      "latest_obs": "2026-08-01",
+      "rows": 152,
+      "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
+      "message": ""
+    },
+    "eer": {
+      "status": "ok",
+      "last_ok_utc": "2026-11-30T23:37:17Z",
+      "latest_obs": "2026-10-01",
+      "rows": 154,
+      "source_detail": "BIS SDMX API: WS_EER M.N.B.AE and M.R.B.AE",
+      "message": ""
+    },
+    "reserves": {
+      "status": "ok",
+      "last_ok_utc": "2026-11-30T23:37:17Z",
+      "latest_obs": "2026-09-01",
+      "rows": 153,
+      "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IL/+/ARE.TRGMV_REVS.USD.M (fallback)",
+      "message": ""
+    },
+    "fx": {
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-11-30T23:49:03Z",
+      "latest_obs": "2026-09-01",
+      "rows": 153,
+      "source_detail": "https://fcsc.gov.ae/wp-content/uploads/2025/06/EXR.xml (ENDE_XDC_USD_RATE) [manual run: FCSC files fetched via a browser on 30 Nov 2026 because FCSC blocks GitHub's servers]",
+      "note": ""
+    }
+  },
+  "last_run_utc": "2026-11-30T23:49:03Z",
+  "last_run_summary": "5/5 series updated",
+  "last_successful_refresh_utc": "2026-11-30T23:49:03Z"
+}

@@ -71,6 +71,8 @@ def fmt_obs(sid, ts):
     f = SERIES[sid]["freq"]
     if f.startswith("Quarterly"):
         return f"{ts.year} Q{(ts.month - 1) // 3 + 1}"
+    if f.startswith("Annual"):
+        return f"{ts.year}"
     if f.startswith("Monthly"):
         return f"{ts:%b %Y}"
     return f"{ts:%d %b %Y}"
@@ -82,6 +84,8 @@ def latest_obs(sid, col=None):
         return None
     if col:
         df = df[df[col].notna()]
+    if "projection" in df:
+        df = df[~df["projection"].astype(bool)]
     return df["date"].max() if not df.empty else None
 
 
@@ -98,11 +102,11 @@ with left:
     )
 with right:
     summary = meta.get("last_run_summary", "")
-    partial = meta.get("last_run_utc") and meta.get("last_run_utc") != meta.get("last_successful_refresh_utc")
+    n_stale = sum(smeta.get(k, {}).get("status") != "ok" for k in SERIES)
     st.markdown(
         f"<div class='refresh'>Last successful data refresh<br><b>{fmt_ts(meta.get('last_successful_refresh_utc'))}</b><br>"
-        f"Latest refresh attempt: {fmt_ts(meta.get('last_run_utc'))}"
-        f"{' · <span class=warn>' + summary + '</span>' if partial else ''}<br>"
+        f"Latest run: {fmt_ts(meta.get('last_run_utc'))} · {summary}"
+        f"{f' · <span class=warn>{n_stale} shown from an earlier fetch</span>' if n_stale else ''}<br>"
         f"Schedule: daily at 06:00 GST (GitHub Actions)<br>"
         f"<i>Refresh time is when data were fetched; each chart shows its own latest observation date.</i></div>",
         unsafe_allow_html=True,
@@ -168,6 +172,20 @@ def make_chart(sid):
             fillcolor="rgba(37,125,224,0.12)" if s["kind"] == "area" else None,
             hovertemplate="%{y:,.2f}<extra>" + name + "</extra>",
         )
+    if s.get("overlay"):
+        oid, ocol, oname, ocolor = s["overlay"]
+        o = load_series(oid)
+        if not o.empty and ocol in o:
+            o = o[(o["date"] >= start) & (o["date"].dt.year <= today.year + 1)].dropna(subset=[ocol])
+            proj = o["projection"].astype(bool) if "projection" in o else pd.Series(False, index=o.index)
+            fig.add_scatter(
+                x=o["date"], y=o[ocol], name=oname, mode="lines+markers",
+                line=dict(color=ocolor, width=1.5, dash="dot"),
+                marker=dict(size=8, color=[("rgba(0,0,0,0)" if p else ocolor) for p in proj],
+                            line=dict(color=ocolor, width=2)),
+                customdata=[f"{d.year}{' (IMF projection)' if p else ''}" for d, p in zip(o["date"], proj)],
+                hovertemplate="%{customdata}: %{y:.1f}%<extra>IMF WEO</extra>",
+            )
     if s.get("zero_line") or s["kind"] == "bar":
         fig.add_hline(y=0, line=dict(color="#999", width=1))
     if s.get("events"):
@@ -200,10 +218,12 @@ def card(sid):
         status = m.get("status", "missing")
         badge = ""
         if status == "stale":
-            badge = (f"<br><span class='warn'>Latest fetch failed; showing data saved "
-                     f"{fmt_ts(m.get('last_ok_utc'))}</span>")
+            badge = (f"<br><span class='warn'>Latest automatic fetch failed (source blocked the request); "
+                     f"showing data fetched {fmt_ts(m.get('last_ok_utc'))}</span>")
         elif status in ("error", "missing"):
             badge = "<br><span class='err'>Not available yet</span>"
+        elif m.get("note"):
+            badge = f"<br><span class='warn'>{m['note']}</span>"
         st.markdown(
             f"<div class='meta'><b>Units:</b> {s['units']}<br><b>Frequency:</b> {s['freq']} · "
             f"<b>Latest observation:</b> {fmt_obs(sid, latest_obs(sid, s['plot'][0][0]))}<br>"
@@ -215,7 +235,9 @@ def card(sid):
         with st.expander("Method and conventions"):
             st.caption(s["transform"])
             if m.get("source_detail"):
-                st.caption(f"Fetched from: {m['source_detail']}")
+                st.caption(f"Last fetched from: {m['source_detail']}")
+            if m.get("message"):
+                st.caption(f"Latest fetch error: {m['message']}")
 
 
 for sec in SECTIONS:

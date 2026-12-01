@@ -20,28 +20,32 @@ SERIES = {
         "section": "Oil shock and growth",
         "units": "% change year on year, constant 2010 prices",
         "freq": "Quarterly",
-        "source": "FCSC, National Summary Data Page (quarterly national accounts)",
+        "source": "FCSC, National Summary Data Page (quarterly national accounts); IMF World Economic Outlook (annual)",
         "source_url": FCSC_NSDP,
-        "transform": "Year-on-year % change of real GDP (AED mn, constant 2010 prices): 100 × (Q_t / Q_t−4 − 1). "
-                     "Non-oil GDP = total real GDP minus real gross value added of mining and quarrying "
-                     "(ISIC section B, which is crude oil and natural gas extraction in the UAE).",
+        "transform": "Bars: year-on-year % change of quarterly real GDP (AED mn, constant 2010 prices): "
+                     "100 × (Q_t / Q_t−4 − 1). Non-oil GDP = total real GDP minus real gross value added of mining "
+                     "and quarrying (ISIC section B, which is crude oil and natural gas extraction in the UAE). "
+                     "Dots: IMF World Economic Outlook annual real GDP growth (plotted at mid-year), updated "
+                     "automatically each WEO round; years from the WEO vintage year onward are IMF projections.",
         "kind": "bar",
         "plot": [("gdp_total_yoy", "Total real GDP", C1), ("gdp_nonoil_yoy", "Non-oil real GDP", C2)],
+        "overlay": ("weo", "weo_gdp_growth", "IMF WEO, annual (hollow = projection)", C3),
         "kpi": ("gdp_nonoil_yoy", "Non-oil GDP, % y/y", "{:+.1f}%"),
     },
-    "oil": {
-        "title": "Oil sector real output",
+    "crude": {
+        "title": "UAE crude oil production",
         "section": "Oil shock and growth",
-        "units": "AED billion, constant 2010 prices (real GVA of mining and quarrying)",
-        "freq": "Quarterly",
-        "source": "FCSC, National Summary Data Page (quarterly national accounts, ISIC B)",
-        "source_url": FCSC_NSDP,
-        "transform": "Converted from AED mn to AED bn. Mining and quarrying (ISIC B) in the UAE is essentially "
-                     "crude oil and gas extraction, so this is the official real measure of hydrocarbon output. "
-                     "Monthly crude volumes are not used: the UAE has not reported crude production to the "
-                     "JODI-Oil database since 2019, and the UAE's OPEC figures stopped with its exit on 1 May 2026.",
-        "kind": "bar1",
-        "plot": [("oil_real_bn", "Oil sector real GVA", C1)],
+        "units": "Thousand barrels per day (kb/d), crude oil including lease condensate",
+        "freq": "Monthly",
+        "source": "U.S. Energy Information Administration (EIA), International Energy Statistics",
+        "source_url": "https://www.eia.gov/international/data/country/ARE",
+        "transform": "None: EIA monthly estimates in kb/d (series INTL.57-1-ARE-TBPD.M), read from EIA's bulk "
+                     "download file. The UAE does not publish official monthly crude volumes: it has not reported "
+                     "crude production to the JODI-Oil database since 2019, and its OPEC figures end with its exit "
+                     "on 1 May 2026. EIA figures are published with a lag of about four months.",
+        "kind": "line",
+        "plot": [("crude_kbd", "Crude production", C1)],
+        "kpi": ("crude_kbd", "Crude output, kb/d", "{:,.0f}"),
         "events": True,
     },
     "brent": {
@@ -126,6 +130,16 @@ SERIES = {
         "kind": "area",
         "plot": [("reserves_usd_bn", "Official reserve assets", C1)],
         "kpi": ("reserves_usd_bn", "Reserves, US$ bn", "${:.0f}bn"),
+    },
+    "weo": {
+        "title": "Real GDP growth, annual (IMF WEO)",
+        "chart": False,
+        "units": "% change year on year",
+        "freq": "Annual",
+        "source": "IMF World Economic Outlook (NGDP_RPCH)",
+        "source_url": "https://data.imf.org/en/datasets/IMF.RES:WEO",
+        "transform": "None.",
+        "plot": [("weo_gdp_growth", "Real GDP growth", C3)],
     },
     "fx": {
         "title": "AED per USD (official rate)",

@@ -40,6 +40,17 @@ The dashboard was built with Claude (Anthropic) acting as an AI coding agent. Th
 
 ## 3. Decisions the agent made during the build (and why)
 
-- **Oil volumes:** the UAE has not reported crude production or exports to the JODI-Oil database since 2019 (2019 onward is blank), and its OPEC figures end with its exit on 1 May 2026. The official, automatable measure is FCSC's quarterly real gross value added of mining and quarrying (ISIC B: oil and gas extraction), so that series is used.
+- **Oil volumes:** the UAE has not reported crude production or exports to the JODI-Oil database since 2019 (2019 onward is blank), and its OPEC figures end with its exit on 1 May 2026. The chart uses EIA's monthly UAE crude production estimates from EIA's keyless bulk file. (A first version used FCSC's quarterly oil-sector GVA; it was replaced after FCSC proved unreachable from GitHub.)
+- **Quarterly GDP:** only FCSC publishes it as an original source (IMF quarterly datasets have no UAE data; WEO and World Bank are annual; GCC-Stat republishes with a long lag). The chart keeps FCSC's quarterly series and adds IMF WEO annual growth, which refreshes automatically.
 - **Policy rate:** the CBUAE Base Rate is anchored to the Fed's IORB but isn't published as a downloadable series. The chart shows CBUAE's 3-month EIBOR (via FCSC) against IOER/IORB.
 - **CPI rebasing:** FCSC switched the CPI to a 2024 = 100 base in January 2026 without an overlap. 2026 values are linked using the 2024 average of the old index, and 2026 inflation is flagged as an estimate (dashed line).
+- **FCSC access from the cloud:** FCSC's site blocks GitHub's servers (Cloudflare bot protection, HTTP 403). The pipeline falls back to IMF datasets carrying the same CBUAE/FCSC data where they exist. FCSC-only series keep the last successfully fetched values and are flagged on the dashboard. See VERIFICATION.md §3.
+
+## 4. Follow-up prompts during the build (verbatim)
+
+> uploaded — streamlit link … it doesn't show any data
+
+> done – it now says 4/9 series fetched successfully
+
+> why can't we replace GDP and oil output with different sources? I do not believe that FCSC can be the only source for GDP data specifically
+

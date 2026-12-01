@@ -8,8 +8,8 @@ An auto-refreshing Streamlit dashboard tracking the UAE economy, built for an in
 
 | # | Chart | Units | Frequency | Source |
 |---|---|---|---|---|
-| 1 | Real GDP growth: total vs non-oil | % y/y, constant 2010 prices | Quarterly | FCSC National Summary Data Page |
-| 2 | Oil sector real output (mining and quarrying GVA) | AED bn, constant 2010 prices | Quarterly | FCSC National Summary Data Page |
+| 1 | Real GDP growth: total vs non-oil (+ IMF WEO annual) | % y/y, constant 2010 prices | Quarterly (WEO annual) | FCSC National Summary Data Page; IMF WEO |
+| 2 | UAE crude oil production | kb/d | Monthly | U.S. EIA International Energy Statistics (bulk file) |
 | 3 | Brent crude oil price | US$/bbl, monthly average | Monthly | IMF Primary Commodity Price System |
 | 4 | CPI inflation | % y/y | Monthly | FCSC (IMF CPI dataset for pre-2021 history) |
 | 5 | 3-month EIBOR vs Fed IOER/IORB | % p.a., end of month | Monthly | CBUAE via FCSC; Federal Reserve via FRED |
@@ -33,6 +33,7 @@ GitHub Actions (daily 02:00 UTC = 06:00 GST, or "Run workflow")
 Streamlit Community Cloud redeploys on the new commit → app.py reads the files
 ```
 
+- FCSC's website blocks GitHub's servers (Cloudflare, HTTP 403). Reserves, the AED/USD rate and CPI history fall back to IMF datasets carrying the same CBUAE/FCSC data. FCSC-only series keep their last successfully fetched values and are flagged on the chart. See `VERIFICATION.md`.
 - Each series is fetched independently. If a source is down, the previous data are kept and the chart is flagged "stale". One failing site can't blank the dashboard.
 - The header shows the **last successful refresh** (when the data were fetched). Each chart separately shows its **latest observation date** (the period the newest data point refers to).
 
