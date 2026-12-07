@@ -11,7 +11,7 @@
     },
     "brent": {
       "status": "ok",
-      "last_ok_utc": "2026-12-06T10:06:39Z",
+      "last_ok_utc": "2026-12-07T11:14:26Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M",
@@ -21,7 +21,7 @@
     "cpi": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-06T10:06:39Z",
+      "last_ok_utc": "2026-12-07T11:14:26Z",
       "latest_obs": "2026-06-01",
       "rows": 150,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARE.CPI._T.IX.M (fallback) + saved FCSC observations",
@@ -30,24 +30,24 @@
     "rates": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-06T10:06:39Z",
+      "last_ok_utc": "2026-12-07T11:14:26Z",
       "latest_obs": "2026-12-01",
       "rows": 156,
       "source_detail": "CBUAE EIBOR spreadsheets (fallback) + Federal Reserve Board DDP (PRATES: RESBME_N.D, RESBM_N.D)",
       "note": "FCSC unavailable (HTTPError); EIBOR taken from CBUAE's own files."
     },
     "credit": {
-      "status": "ok",
+      "status": "stale",
       "last_ok_utc": "2026-12-06T10:06:39Z",
       "latest_obs": "2026-08-01",
       "rows": 152,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
-      "message": "",
-      "note": ""
+      "message": "HTTPError: 401 Client Error: Unauthorized for url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
+      "note": "Automatic fetch failed; showing the data from the last successful fetch."
     },
     "eer": {
       "status": "ok",
-      "last_ok_utc": "2026-12-06T10:06:39Z",
+      "last_ok_utc": "2026-12-07T11:14:26Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "BIS SDMX API: WS_EER M.N.B.AE and M.R.B.AE",
@@ -55,26 +55,26 @@
       "note": ""
     },
     "reserves": {
-      "status": "ok",
+      "status": "stale",
       "last_ok_utc": "2026-12-06T10:06:39Z",
       "latest_obs": "2026-09-01",
       "rows": 153,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IL/+/ARE.TRGMV_REVS.USD.M (fallback)",
-      "message": "",
-      "note": "FCSC unavailable (HTTPError); used the same CBUAE data as published in the IMF International Liquidity dataset."
+      "message": "HTTPError: 401 Client Error: Unauthorized for url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
+      "note": "Automatic fetch failed; showing the data from the last successful fetch."
     },
     "fx": {
-      "status": "ok",
-      "message": "",
+      "status": "stale",
+      "message": "HTTPError: 401 Client Error: Unauthorized for url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
       "last_ok_utc": "2026-12-06T10:06:39Z",
       "latest_obs": "2026-11-01",
       "rows": 155,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/ER/+/ARE.XDC_USD.EOP_RT.M (fallback)",
-      "note": "FCSC unavailable (HTTPError); used IMF Exchange Rates dataset."
+      "note": "Automatic fetch failed; showing the data from the last successful fetch."
     },
     "crude": {
       "status": "ok",
-      "last_ok_utc": "2026-12-06T10:06:39Z",
+      "last_ok_utc": "2026-12-07T11:14:26Z",
       "latest_obs": "2026-07-01",
       "rows": 151,
       "source_detail": "https://www.eia.gov/opendata/bulk/INTL.zip (INTL.57-1-ARE-TBPD.M; EIA last updated 2026-11-09)",
@@ -83,7 +83,7 @@
     },
     "weo": {
       "status": "ok",
-      "last_ok_utc": "2026-12-06T10:06:39Z",
+      "last_ok_utc": "2026-12-07T11:14:26Z",
       "latest_obs": "2025-07-01",
       "rows": 18,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/ARE.NGDP_RPCH.A (WEO vintage 2026; years >= 2026 are projections)",
@@ -91,7 +91,7 @@
       "note": ""
     }
   },
-  "last_run_utc": "2026-12-06T10:06:39Z",
-  "last_run_summary": "9/10 series updated",
-  "last_successful_refresh_utc": "2026-12-06T10:06:39Z"
+  "last_run_utc": "2026-12-07T11:14:26Z",
+  "last_run_summary": "6/10 series updated",
+  "last_successful_refresh_utc": "2026-12-07T11:14:26Z"
 }
