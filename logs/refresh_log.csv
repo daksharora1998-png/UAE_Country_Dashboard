@@ -88,3 +88,13 @@ run_utc,series,status,rows,latest_obs,message
 2026-12-07T11:14:26Z,eer,ok,154,2026-10-01,
 2026-12-07T11:14:26Z,reserves,stale,153,2026-09-01,HTTPError: 401 Client Error: Unauthorized for url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M
 2026-12-07T11:14:26Z,fx,stale,155,2026-11-01,HTTPError: 401 Client Error: Unauthorized for url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M
+2026-12-08T12:59:15Z,gdp,stale,50,2026-04-01,HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml
+2026-12-08T12:59:15Z,crude,ok,151,2026-07-01,
+2026-12-08T12:59:15Z,brent,ok,154,2026-10-01,
+2026-12-08T12:59:15Z,weo,ok,18,2025-07-01,
+2026-12-08T12:59:15Z,cpi,ok,150,2026-06-01,
+2026-12-08T12:59:15Z,rates,ok,156,2026-12-01,
+2026-12-08T12:59:15Z,credit,ok,152,2026-08-01,
+2026-12-08T12:59:15Z,eer,ok,154,2026-10-01,
+2026-12-08T12:59:15Z,reserves,ok,153,2026-09-01,
+2026-12-08T12:59:15Z,fx,ok,155,2026-11-01,
