@@ -11,7 +11,7 @@
     },
     "brent": {
       "status": "ok",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M",
@@ -21,7 +21,7 @@
     "cpi": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-06-01",
       "rows": 150,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARE.CPI._T.IX.M (fallback) + saved FCSC observations",
@@ -30,7 +30,7 @@
     "rates": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-12-01",
       "rows": 156,
       "source_detail": "CBUAE EIBOR spreadsheets (fallback) + Federal Reserve Board DDP (PRATES: RESBME_N.D, RESBM_N.D)",
@@ -38,7 +38,7 @@
     },
     "credit": {
       "status": "ok",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-08-01",
       "rows": 152,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
@@ -47,7 +47,7 @@
     },
     "eer": {
       "status": "ok",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "BIS SDMX API: WS_EER M.N.B.AE and M.R.B.AE",
@@ -56,7 +56,7 @@
     },
     "reserves": {
       "status": "ok",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-09-01",
       "rows": 153,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IL/+/ARE.TRGMV_REVS.USD.M (fallback)",
@@ -66,7 +66,7 @@
     "fx": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-11-01",
       "rows": 155,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/ER/+/ARE.XDC_USD.EOP_RT.M (fallback)",
@@ -74,7 +74,7 @@
     },
     "crude": {
       "status": "ok",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2026-07-01",
       "rows": 151,
       "source_detail": "https://www.eia.gov/opendata/bulk/INTL.zip (INTL.57-1-ARE-TBPD.M; EIA last updated 2026-11-09)",
@@ -83,7 +83,7 @@
     },
     "weo": {
       "status": "ok",
-      "last_ok_utc": "2026-12-08T12:59:15Z",
+      "last_ok_utc": "2026-12-09T14:32:55Z",
       "latest_obs": "2025-07-01",
       "rows": 18,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/ARE.NGDP_RPCH.A (WEO vintage 2026; years >= 2026 are projections)",
@@ -91,7 +91,7 @@
       "note": ""
     }
   },
-  "last_run_utc": "2026-12-08T12:59:15Z",
+  "last_run_utc": "2026-12-09T14:32:55Z",
   "last_run_summary": "9/10 series updated",
-  "last_successful_refresh_utc": "2026-12-08T12:59:15Z"
+  "last_successful_refresh_utc": "2026-12-09T14:32:55Z"
 }
