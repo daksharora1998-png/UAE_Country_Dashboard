@@ -228,3 +228,13 @@ run_utc,series,status,rows,latest_obs,message
 2026-12-21T08:38:43Z,eer,ok,155,2026-11-01,
 2026-12-21T08:38:43Z,reserves,ok,154,2026-10-01,
 2026-12-21T08:38:43Z,fx,ok,155,2026-11-01,
+2026-12-22T08:39:42Z,gdp,stale,50,2026-04-01,HTTPError: 403 Client Error: Forbidden for url: https://fcsc.gov.ae/wp-content/uploads/2025/05/NAG_UAE.xml
+2026-12-22T08:39:42Z,crude,stale,151,2026-07-01,HTTPError: 403 Client Error: Forbidden for url: https://www.eia.gov/opendata/bulk/INTL.zip
+2026-12-22T08:39:42Z,brent,ok,155,2026-11-01,
+2026-12-22T08:39:42Z,weo,ok,18,2025-07-01,
+2026-12-22T08:39:42Z,cpi,ok,150,2026-06-01,
+2026-12-22T08:39:42Z,rates,ok,156,2026-12-01,
+2026-12-22T08:39:42Z,credit,ok,154,2026-10-01,
+2026-12-22T08:39:42Z,eer,ok,155,2026-11-01,
+2026-12-22T08:39:42Z,reserves,ok,154,2026-10-01,
+2026-12-22T08:39:42Z,fx,ok,155,2026-11-01,
