@@ -10,67 +10,67 @@
       "note": "Automatic fetch failed; showing the data from the last successful fetch."
     },
     "brent": {
-      "status": "stale",
-      "last_ok_utc": "2026-12-22T08:39:42Z",
+      "status": "ok",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2026-11-01",
       "rows": 155,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.imf.org', port=443) at 0x7f541f260910>, 'Connection to api.imf.org timed out.",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "message": "",
+      "note": ""
     },
     "cpi": {
-      "status": "stale",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.imf.org', port=443) at 0x7f541f260910>, 'Connection to api.imf.org timed out.",
-      "last_ok_utc": "2026-12-22T08:39:42Z",
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2026-06-01",
       "rows": 150,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARE.CPI._T.IX.M (fallback)",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "note": "FCSC unavailable (HTTPError); IMF CPI dataset used."
     },
     "rates": {
       "status": "ok",
       "message": "",
-      "last_ok_utc": "2026-12-23T08:34:02Z",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2026-12-01",
       "rows": 156,
       "source_detail": "CBUAE EIBOR spreadsheets (fallback) + Federal Reserve Board DDP (PRATES: RESBME_N.D, RESBM_N.D)",
       "note": "FCSC unavailable (HTTPError); EIBOR taken from CBUAE's own files."
     },
     "credit": {
-      "status": "stale",
-      "last_ok_utc": "2026-12-22T08:39:42Z",
+      "status": "ok",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_DC/+/ARE.DCORP_A_ACO_PS.XDC.M",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.imf.org', port=443) at 0x7f541f260910>, 'Connection to api.imf.org timed out.",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "message": "",
+      "note": ""
     },
     "eer": {
-      "status": "ok",
+      "status": "stale",
       "last_ok_utc": "2026-12-23T08:34:02Z",
       "latest_obs": "2026-11-01",
       "rows": 155,
       "source_detail": "BIS SDMX API: WS_EER M.N.B.AE and M.R.B.AE",
-      "message": "",
-      "note": ""
+      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v1/data/WS_EER/M.N.B.AE/all?format=csv&startPeriod=2014-01",
+      "note": "Automatic fetch failed; showing the data from the last successful fetch."
     },
     "reserves": {
-      "status": "stale",
-      "last_ok_utc": "2026-12-22T08:39:42Z",
+      "status": "ok",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2026-10-01",
       "rows": 154,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IL/+/ARE.TRGMV_REVS.USD.M (fallback)",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.imf.org', port=443) at 0x7f541f260910>, 'Connection to api.imf.org timed out.",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "message": "",
+      "note": "FCSC unavailable (HTTPError); used the same CBUAE data as published in the IMF International Liquidity dataset."
     },
     "fx": {
-      "status": "stale",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.imf.org', port=443) at 0x7f541f260910>, 'Connection to api.imf.org timed out.",
-      "last_ok_utc": "2026-12-22T08:39:42Z",
+      "status": "ok",
+      "message": "",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2026-11-01",
       "rows": 155,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/ER/+/ARE.XDC_USD.EOP_RT.M (fallback)",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "note": "FCSC unavailable (HTTPError); used IMF Exchange Rates dataset."
     },
     "crude": {
       "status": "stale",
@@ -82,16 +82,16 @@
       "note": "Automatic fetch failed; showing the data from the last successful fetch."
     },
     "weo": {
-      "status": "stale",
-      "last_ok_utc": "2026-12-22T08:39:42Z",
+      "status": "ok",
+      "last_ok_utc": "2026-12-24T08:33:12Z",
       "latest_obs": "2025-07-01",
       "rows": 18,
       "source_detail": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/ARE.NGDP_RPCH.A (WEO vintage 2026; years >= 2026 are projections)",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/+/G001.POILBRE.USD.M (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.imf.org', port=443) at 0x7f541f260910>, 'Connection to api.imf.org timed out.",
-      "note": "Automatic fetch failed; showing the data from the last successful fetch."
+      "message": "",
+      "note": ""
     }
   },
-  "last_run_utc": "2026-12-23T08:34:02Z",
-  "last_run_summary": "2/10 series updated",
-  "last_successful_refresh_utc": "2026-12-23T08:34:02Z"
+  "last_run_utc": "2026-12-24T08:33:12Z",
+  "last_run_summary": "7/10 series updated",
+  "last_successful_refresh_utc": "2026-12-24T08:33:12Z"
 }
